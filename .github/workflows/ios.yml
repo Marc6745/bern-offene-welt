@@ -6,9 +6,14 @@ on:
         description: Signieren und zu TestFlight hochladen
         type: boolean
         default: false
+      rechner:
+        description: Mac-Typ (bei langer Warteschlange wechseln)
+        type: choice
+        options: [macos-26-intel, macos-26]
+        default: macos-26-intel
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: ${{ inputs.rechner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
