@@ -1,0 +1,18 @@
+import {clamp} from './util.js';
+export class Input{constructor(el){this.k={};this.hit={};this.mx=0;this.my=0;this.mb=[0,0,0];this.wheel=0;this.stick={x:0,y:0};this.tb={};this.lock=false;this.el=el;this.touch=matchMedia('(pointer:coarse)').matches||'ontouchstart'in window;this.on=false;this.sens=1;this.drag=null;
+    addEventListener('keydown',e=>{if(!this.on)return;if(['Space','Tab','ArrowUp','ArrowDown','F1','AltLeft'].includes(e.code))e.preventDefault();if(!e.repeat){this.hit[e.code]=1}this.k[e.code]=1});addEventListener('keyup',e=>{this.k[e.code]=0});addEventListener('blur',()=>{this.k={};this.mb=[0,0,0]});
+    addEventListener('mousemove',e=>{if(!this.on||this.touch&&!this.lock)return;if(this.lock){this.mx+=clamp(e.movementX,-200,200);this.my+=clamp(e.movementY,-200,200)}else if(this.drag){this.mx+=e.clientX-this.drag[0];this.my+=e.clientY-this.drag[1];this.drag=[e.clientX,e.clientY]}});
+    el.addEventListener('mousedown',e=>{if(!this.on||this.touch)return;if(!this.lock&&!this.noLock){this.reqLock()}this.drag=[e.clientX,e.clientY];this.mb[e.button]=1;if(e.button===0)this.hit.fire=1;e.preventDefault()});addEventListener('mouseup',e=>{this.mb[e.button]=0;this.drag=null});el.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('wheel',e=>{if(this.on)this.wheel+=Math.sign(e.deltaY)},{passive:true});
+    document.addEventListener('pointerlockchange',()=>{const l=document.pointerLockElement===el;if(this.lock&&!l&&this.on)this.onUnlock?.();this.lock=l});
+    // Touch: links Stick, rechts Blick
+    const T=new Map();let sb=null;el.addEventListener('touchstart',e=>{e.preventDefault();if(!this.on)return;for(const t of e.changedTouches){if(t.clientX<innerWidth*.42&&!sb){sb={id:t.identifier,x:t.clientX,y:t.clientY};this.onStick?.(sb,0,0)}else T.set(t.identifier,[t.clientX,t.clientY])}},{passive:false});
+    el.addEventListener('touchmove',e=>{e.preventDefault();for(const t of e.changedTouches){if(sb&&t.identifier===sb.id){const R=54;let dx=(t.clientX-sb.x)/R,dy=(t.clientY-sb.y)/R;const l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l}this.stick={x:dx,y:dy};this.onStick?.(sb,dx*R,dy*R)}else if(T.has(t.identifier)){const q=T.get(t.identifier);this.mx+=(t.clientX-q[0])*1.9;this.my+=(t.clientY-q[1])*1.9;T.set(t.identifier,[t.clientX,t.clientY])}}},{passive:false});
+    const end=e=>{for(const t of e.changedTouches){if(sb&&t.identifier===sb.id){sb=null;this.stick={x:0,y:0};this.onStick?.(null)}T.delete(t.identifier)}};el.addEventListener('touchend',end);el.addEventListener('touchcancel',end)}
+  reqLock(){try{const r=this.el.requestPointerLock?.();r?.catch?.(()=>{this.noLock=true})}catch{this.noLock=true}}
+  poll(){const g=[...(navigator.getGamepads?.()||[])].find(Boolean),P=this.pad||{};this.pad=null;if(g&&g.connected){const dz=v=>Math.abs(v)<.14?0:v,b=i=>g.buttons[i]?.value||0,o={lx:dz(g.axes[0]||0),ly:dz(g.axes[1]||0),rx:dz(g.axes[2]||0),ry:dz(g.axes[3]||0),b:g.buttons.map(x=>x.value)};this.mx+=o.rx*Math.abs(o.rx)*22;this.my+=o.ry*Math.abs(o.ry)*16;const M={0:'Space',2:'KeyR',3:'KeyF',1:'KeyC',4:'KeyQ',5:'WNext',8:'KeyM',9:'Escape',12:'KeyV',13:'KeyH',14:'KeyG',15:'KeyT'};for(const i in M)if(b(i)>.5&&!((P.b||[])[i]>.5)){this.hit[M[i]]=1}this.pad=o;}}
+  get x(){const p=this.pad;return clamp((this.k.KeyD||this.k.ArrowRight?1:0)-(this.k.KeyA||this.k.ArrowLeft?1:0)+this.stick.x+(p?p.lx:0),-1,1)}
+  get y(){const p=this.pad;return clamp((this.k.KeyW||this.k.ArrowUp?1:0)-(this.k.KeyS||this.k.ArrowDown?1:0)-this.stick.y-(p?p.ly:0),-1,1)}
+  b(n){return!!this.tb[n]}
+  pb(i){return this.pad?this.pad.b[i]||0:0}
+  took(n){const v=this.hit[n];this.hit[n]=0;return v}
+  end(){this.mx=this.my=0;this.wheel=0;this.hit={}}}

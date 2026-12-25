@@ -1,0 +1,13 @@
+import * as THREE from 'three';
+// Sammler für Geometrie mit Vertexfarben (und uvl für Fassaden-Array)
+export class SG{constructor(){this.p=[];this.n=[];this.c=[];this.u=[];this.i=[];this.m=new THREE.Matrix4();this.l=0;this.us=4}
+  col(c){this.C=new THREE.Color(c);return this}
+  geo(g,x=0,y=0,z=0,rx=0,ry=0,rz=0,sx=1,sy=1,sz=1){const M=new THREE.Matrix4().compose(new THREE.Vector3(x,y,z),new THREE.Quaternion().setFromEuler(new THREE.Euler(rx,ry,rz,'YXZ')),new THREE.Vector3(sx,sy,sz)).premultiply(this.m);const N=new THREE.Matrix3().getNormalMatrix(M),b=this.p.length/3,P=g.attributes.position,Q=g.attributes.normal,U=g.attributes.uv,v=new THREE.Vector3();const s=this.C.clone().convertLinearToSRGB();for(let i=0;i<P.count;i++){v.fromBufferAttribute(P,i).applyMatrix4(M);this.p.push(v.x,v.y,v.z);const wx=v.x,wy=v.y,wz=v.z;v.fromBufferAttribute(Q,i).applyMatrix3(N).normalize();this.n.push(v.x,v.y,v.z);if(this.raw&&U)this.u.push(U.getX(i)*this.raw[0],U.getY(i)*this.raw[1],this.l);else this.u.push((Math.abs(v.x)>Math.abs(v.z)?wz:wx)/this.us/2,wy/this.us/2,this.l);this.c.push(s.r*255,s.g*255,s.b*255,0)}
+    if(g.index)for(let i=0;i<g.index.count;i++)this.i.push(b+g.index.getX(i));else for(let i=0;i<P.count;i++)this.i.push(b+i);g.dispose();return this}
+  box(x,y,z,w,h,d,ry=0,rx=0,rz=0){return this.geo(new THREE.BoxGeometry(w,h,d),x,y+h/2,z,rx,ry,rz)}
+  cyl(x,y,z,r0,r1,h,n=12,rx=0,rz=0){return this.geo(new THREE.CylinderGeometry(r1,r0,h,n),x,y+(rx||rz?0:h/2),z,rx,0,rz)}
+  sph(x,y,z,r,sy=1,n=14){return this.geo(new THREE.SphereGeometry(r,n,Math.max(6,n*.6|0)),x,y,z,0,0,0,1,sy,1)}
+  lathe(x,y,z,pts,n=24){return this.geo(new THREE.LatheGeometry(pts.map(p=>new THREE.Vector2(...p)),n),x,y,z)}
+  prism(x,y,z,w,h,d,ry=0){ // Giebeldach, First entlang x
+    const g=new THREE.BufferGeometry(),a=w/2,b=d/2,V=[[-a,0,b],[a,0,b],[a,h,0],[-a,h,0],[a,0,-b],[-a,0,-b],[-a,h,0],[a,h,0],[a,0,b],[a,0,-b],[a,h,0],[-a,0,-b],[-a,0,b],[-a,h,0]];g.setAttribute('position',new THREE.Float32BufferAttribute(V.flat(),3));g.setIndex([0,1,2,0,2,3,4,5,6,4,6,7,8,9,10,11,12,13]);const q=g.toNonIndexed();q.computeVertexNormals();return this.geo(q,x,y,z,0,ry,0)}
+  out(){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(this.p,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(this.n,3));g.setAttribute('uvl',new THREE.Float32BufferAttribute(this.u,3));g.setAttribute('col',new THREE.BufferAttribute(new Uint8Array(this.c),4,true));const f=new Float32Array(this.c.length/4*3),k=new THREE.Color();for(let i=0;i<f.length/3;i++){k.setRGB(this.c[4*i]/255,this.c[4*i+1]/255,this.c[4*i+2]/255,THREE.SRGBColorSpace);f.set([k.r,k.g,k.b],3*i)}g.setAttribute('color',new THREE.BufferAttribute(f,3));g.setIndex(this.i);return g}}

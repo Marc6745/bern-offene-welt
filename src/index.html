@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Bern Offene Welt</title>
+<meta name="claude:search" content="Offene Welt Spiel: Bern und die ganze Schweiz in 3D mit Autos, Flugzeugen, Helikoptern, Waffen und Aufträgen.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<style>
+:root{--r:#d8232a;--g:rgba(16,20,24,.72);--l:env(safe-area-inset-left,0px);--rr:env(safe-area-inset-right,0px);--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#11161a;color:#f3f1ea;font:15px/1.4 "Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none;overscroll-behavior:none}
+button{font:inherit;color:inherit;border:0;border-radius:6px;background:rgba(255,255,255,.13);padding:9px 15px;min-height:40px;cursor:pointer}
+button:hover{background:rgba(255,255,255,.22)}button:focus-visible{outline:2px solid #fff;outline-offset:2px}button:disabled{opacity:.35;cursor:default}
+#view,#view canvas{position:fixed;inset:0;display:block}
+#boot{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(6vh + var(--t)) calc(6vw + var(--rr)) calc(7vh + var(--b)) calc(6vw + var(--l));background:#11161a;transition:background .9s,opacity .6s}
+#boot.ready{background:linear-gradient(0deg,rgba(10,14,18,.82),rgba(10,14,18,0) 65%)}#boot.gone{opacity:0;pointer-events:none}
+#boot h1{margin:0;font-size:clamp(58px,15vw,170px);line-height:.86;font-weight:800;letter-spacing:-.045em}#boot h1 i{display:inline-block;width:.17em;height:.17em;margin-left:.06em;background:linear-gradient(#fff,#fff) 50% 50%/60% 20% no-repeat,linear-gradient(#fff,#fff) 50% 50%/20% 60% no-repeat,var(--r)}
+#boot p{margin:14px 0 20px;max-width:34em;font-size:17px;color:#d9d8d2}#bar{height:3px;max-width:420px;background:rgba(255,255,255,.18)}#bar i{display:block;height:100%;width:0;background:var(--r);transition:width .3s}
+#boot .btns{display:none;gap:10px;flex-wrap:wrap}#boot.ready .btns{display:flex}#boot.ready #bar{display:none}#boot .btns button{font-size:18px;font-weight:700;padding:14px 26px}#go{background:var(--r)}#go:hover{background:#ee3038}#msg{color:#ffb0a8;min-height:1em}#boot small{color:#a9aca8;margin-top:18px}
+[hidden]{display:none!important}
+#load{position:fixed;inset:0;z-index:30;background:#11161a;display:none;align-items:flex-end;padding:7vh calc(6vw + var(--l));font-size:26px;font-weight:700}#load.on{display:flex}
+#hud{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;text-shadow:0 1px 3px rgba(0,0,0,.75);font-variant-numeric:tabular-nums}.play #hud{opacity:1}
+#mmw{position:absolute;left:calc(16px + var(--l));bottom:calc(16px + var(--b));width:190px}#mm{width:190px;height:190px;border-radius:50%;display:block;border:3px solid rgba(12,15,18,.8);pointer-events:auto;cursor:pointer}
+.meter{height:6px;margin-top:6px;background:rgba(0,0,0,.5);border-radius:3px;overflow:hidden}.meter i{display:block;height:100%;background:#58b368}#ar i{background:#4f8fdc}
+#tr{position:absolute;right:calc(18px + var(--rr));top:calc(14px + var(--t));text-align:right}#money{font-size:23px;font-weight:700;color:#a8dc9c}#clock{font-size:15px}#gun{pointer-events:auto;margin-top:2px}#gun b{font-weight:600}#gun span{margin-left:8px;font-size:18px;font-weight:700}
+#stars{font-size:25px;letter-spacing:2px;opacity:0;transition:opacity .4s}#stars.on{opacity:1}#stars i{font-style:normal;color:rgba(255,255,255,.25)}#stars i.on{color:#ffc93c}
+#speed{position:absolute;right:calc(18px + var(--rr));bottom:calc(18px + var(--b));text-align:right;font-size:15px}#speed b{font-size:32px;line-height:1.05}#speed em{color:#ff8f7a;font-style:normal}
+#goal{position:absolute;left:50%;top:calc(16px + var(--t));transform:translateX(-50%);background:var(--g);padding:8px 16px;border-radius:6px;display:none;gap:14px;max-width:min(560px,48vw)}#goal.on{display:flex}#goal b{color:#ffc93c}
+#toast,#hint{position:absolute;left:50%;transform:translateX(-50%);background:var(--g);padding:8px 15px;border-radius:6px;opacity:0;transition:opacity .25s;max-width:min(620px,60vw);text-align:center}#toast{bottom:calc(70px + var(--b))}#hint{bottom:calc(24px + var(--b))}#toast.on,#hint.on{opacity:1}
+#big{position:absolute;left:0;right:0;top:27%;text-align:center;opacity:0;pointer-events:none}#big b{display:block;font-size:clamp(34px,6vw,72px);font-weight:800;letter-spacing:-.03em;line-height:1}#big span{font-size:18px}#big.on{animation:bg 4.2s both}@keyframes bg{0%{opacity:0;transform:scale(1.06)}8%,82%{opacity:1;transform:none}100%{opacity:0}}
+#where,#vname{position:absolute;right:calc(18px + var(--rr));bottom:calc(128px + var(--b));font-size:21px;font-weight:600;opacity:0}#vname{bottom:calc(160px + var(--b));color:#ffd98a}#where.on,#vname.on{animation:wh 5s both}@keyframes wh{0%{opacity:0}8%,75%{opacity:1}100%{opacity:0}}
+#cross{position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;box-shadow:0 0 2px #000;opacity:0}#cross.on{opacity:.9}#cross.hit,#cross.kill{width:22px;height:22px;margin:-11px;border-radius:0;box-shadow:none;background:linear-gradient(45deg,transparent 46%,#fff 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,#fff 46% 54%,transparent 54%);opacity:1}#cross.kill{filter:sepia(1) saturate(9) hue-rotate(-40deg)}
+#cross.sn::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at center,transparent 0 38vmin,#000 38.6vmin)}#cross.sn::after{content:"";position:fixed;left:50%;top:50%;width:70vmin;height:70vmin;transform:translate(-50%,-50%);background:linear-gradient(#000,#000) 50% 50%/1px 100% no-repeat,linear-gradient(#000,#000) 50% 50%/100% 1px no-repeat}
+#hurt{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(170,20,16,.85))}
+/* Menü */
+#menu{position:fixed;inset:0;z-index:20;background:rgba(15,19,23,.93);display:none;flex-direction:column;padding:var(--t) var(--rr) var(--b) var(--l)}#menu.on{display:flex}
+#top{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.12)}#tabs{display:flex;gap:4px;overflow-x:auto;flex:1;touch-action:pan-x;scrollbar-width:none}#tabs button{background:none;white-space:nowrap;padding:8px 12px;font-weight:600;color:#b9bdba}#tabs button.on{color:#fff;box-shadow:inset 0 -3px var(--r);border-radius:0}
+#close{background:var(--r);font-weight:700;flex:none}#page{display:none;flex:1;overflow-y:auto;padding:8px 20px 40px;touch-action:pan-y}#page.on{display:block}#page>*{max-width:760px;margin-inline:auto}#page h2{font-size:20px;margin-top:24px;margin-bottom:8px}#page p{color:#c8cac5;margin-top:4px;margin-bottom:10px}
+.card,.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1)}.card>div{flex:1;min-width:0}.card b{display:block;font-size:16px}.card span{color:#b6bab6;font-size:14px}.card button{flex:none}.row{justify-content:space-between;flex-wrap:wrap}.row input{flex:1;max-width:340px;accent-color:var(--r);min-height:30px}.row output{width:62px;text-align:right}.seg{display:flex;gap:4px;flex-wrap:wrap}.seg button.on{background:#f3f1ea;color:#15191d}
+#page table{margin-top:14px;border-collapse:collapse;width:100%}#page td{padding:6px 10px 6px 0;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}#page td:first-child{font-weight:600;white-space:nowrap}
+#mapw{display:none;flex:1;position:relative;min-height:0}#mapw.on{display:block}#map{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#mbt{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px}#mbt button,#msel{background:rgba(16,20,24,.86)}#msel{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:9px 12px;border-radius:8px;max-width:94%;flex-wrap:wrap;justify-content:center}#msel.on{display:flex}#mgo{background:var(--r)}
+#osm{position:absolute;left:8px;bottom:6px;font-size:11px;color:#d5d7d3;text-shadow:0 0 3px #000}
+/* Touch */
+#pad{display:none}.touch.play #pad{display:block}#pad button,#btnMenu{position:fixed;pointer-events:auto;touch-action:none;width:62px;height:62px;border-radius:50%;padding:0;background:rgba(16,20,24,.5);border:1.5px solid rgba(255,255,255,.45);font-size:12px;font-weight:700;z-index:5}#pad button.dn{background:rgba(255,255,255,.5);color:#000}
+#btnMenu{display:none;left:50%;top:calc(10px + var(--t));width:auto;height:38px;min-height:38px;border-radius:19px;padding:0 16px;transform:translateX(-50%)}.touch.play #btnMenu{display:block}.touch #goal{top:calc(56px + var(--t))}
+#stick{position:fixed;width:116px;height:116px;margin:-58px;border-radius:50%;border:2px solid rgba(255,255,255,.35);display:none;pointer-events:none;z-index:4}#stick.on{display:block}#stick i{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.5)}
+.touch #mmw{bottom:auto;top:calc(12px + var(--t));width:120px}.touch #mm{width:120px;height:120px}.touch #toast{max-width:300px;bottom:calc(64px + var(--b));font-size:13px}.touch #hint{bottom:calc(14px + var(--b))}.touch #speed{right:auto;left:50%;transform:translateX(-50%);bottom:calc(14px + var(--b));text-align:center}.touch #where,.touch #vname{right:auto;left:calc(150px + var(--l));bottom:auto;top:calc(20px + var(--t));font-size:16px}.touch #vname{top:calc(46px + var(--t))}
+#pad .f{right:calc(24px + var(--rr));bottom:calc(92px + var(--b));width:80px;height:80px;background:rgba(200,30,30,.55)}#pad .a{right:calc(118px + var(--rr));bottom:calc(120px + var(--b))}#pad .j{right:calc(28px + var(--rr));bottom:calc(18px + var(--b))}#pad .r{right:calc(104px + var(--rr));bottom:calc(46px + var(--b));width:54px;height:54px}#pad .e{right:calc(30px + var(--rr));bottom:calc(188px + var(--b));display:none}.can #pad .e{display:block}
+#pad .g{right:calc(24px + var(--rr));bottom:calc(66px + var(--b));width:88px;height:88px;background:rgba(40,130,60,.5)}#pad .bk{right:calc(126px + var(--rr));bottom:calc(24px + var(--b));width:74px;height:74px}#pad .hb{right:calc(128px + var(--rr));bottom:calc(112px + var(--b))}#pad .hn{right:calc(214px + var(--rr));bottom:calc(20px + var(--b));width:50px;height:50px}#pad .ra{right:calc(214px + var(--rr));bottom:calc(80px + var(--b));width:50px;height:50px}#pad .up{right:calc(24px + var(--rr));bottom:calc(104px + var(--b));width:74px;height:74px}#pad .dw{right:calc(24px + var(--rr));bottom:calc(18px + var(--b));width:74px;height:74px}#pad .ff{right:calc(116px + var(--rr));bottom:calc(30px + var(--b));width:70px;height:70px;background:rgba(200,30,30,.55)}#pad .mi{right:calc(120px + var(--rr));bottom:calc(112px + var(--b))}
+#pad .foot,#pad .car,#pad .fly,#pad .arm{display:none}body[data-v=""] #pad .foot,body:not([data-v]) #pad .foot,body[data-v=car] #pad .car,body[data-v=heli] #pad .fly,body[data-v=plane] #pad .fly,body[data-guns="1"] #pad .arm{display:block}
+@media(max-height:460px){#mm,.touch #mm,.touch #mmw{width:104px;height:auto}#boot h1{font-size:23vh}}
+@media(max-width:620px) and (orientation:portrait){.touch.play::after{content:"Bitte Gerät quer halten";position:fixed;left:50%;top:44%;transform:translateX(-50%);background:var(--g);padding:10px 16px;border-radius:6px;white-space:nowrap}#goal{max-width:88vw}}
+@media(prefers-reduced-motion:reduce){#big.on,#where.on,#vname.on{animation-timing-function:step-end}}
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="hud"><div id="hurt"></div><div id="cross"></div>
+<div id="tr"><div id="money"></div><div id="clock"></div><div id="gun"><b></b><span></span></div><div id="stars"></div></div>
+<div id="goal"><span></span><b></b></div><div id="big"></div><div id="where"></div><div id="vname"></div><div id="speed"></div><div id="hint"></div><div id="toast" role="status"></div>
+<div id="mmw"><canvas id="mm" width="380" height="380"></canvas><div class="meter" id="hp"><i></i></div><div class="meter" id="ar"><i></i></div></div></div>
+<div id="stick"><i></i></div><button id="btnMenu">Menü</button>
+<div id="pad"><button class="e" data-b="enter" data-tap="1">Tür</button>
+<button class="f foot" data-b="fire">Feuer</button><button class="a foot" data-b="aim" data-tg="1">Zielen</button><button class="j foot" data-b="jump" data-tap="1">Sprung</button><button class="r foot" data-b="reload" data-tap="1">Laden</button>
+<button class="g car" data-b="gas">Gas</button><button class="bk car" data-b="brake">Bremse</button><button class="hb car" data-b="hand">Hand&shy;bremse</button><button class="hn car" data-b="horn" data-tap="1">Hupe</button><button class="ra car" data-b="radio" data-tap="1">Radio</button>
+<button class="up fly" data-b="up">Mehr</button><button class="dw fly" data-b="down">Weniger</button><button class="ff arm" data-b="fire">Feuer</button><button class="mi arm" data-b="mis" data-tap="1">Rakete</button></div>
+<div id="menu"><div id="top"><div id="tabs"></div><button id="close">Weiter spielen</button></div><div id="mapw"><canvas id="map"></canvas><div id="mbt"><button id="zin" aria-label="Grösser">+</button><button id="zout" aria-label="Kleiner">−</button><button id="zch">Schweiz</button><button id="zme">Ich</button></div><div id="msel"><span></span><button id="mway">Wegpunkt</button><button id="mgo">Hierhin reisen</button></div><div id="osm">© OpenStreetMap-Mitwirkende, Overture Maps, swisstopo, Copernicus</div></div><div id="page"></div></div>
+<div id="load">Reise durch die Schweiz …</div>
+<div id="boot"><h1>Bern<i></i></h1><p>Offene Welt im Massstab 1:1. Von den Lauben der Altstadt bis zum Matterhorn, zu Fuss, im Auto, im Helikopter oder im Kampfjet.</p><div id="bar"><i></i></div><div class="btns"><button id="cont" hidden>Weiterspielen</button><button id="go">Neues Spiel</button></div><div id="msg"></div><small>Erfundene Handlung mit Waffen und Action. Empfohlen ab 17 Jahren.</small></div>
+<script src="app.js"></script>
+</body>
+</html>

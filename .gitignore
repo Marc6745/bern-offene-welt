@@ -1,0 +1,8 @@
+node_modules/
+dist/
+www/app.js
+www/worker.js
+www/index.html
+ios/App/App/public/
+web/
+__pycache__/
