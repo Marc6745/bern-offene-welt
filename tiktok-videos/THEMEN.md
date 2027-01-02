@@ -14,6 +14,7 @@
 - Flucht aus Alcatraz 1962 (Ja am 2.1.2027)
 - Violet Jessop, drei Schiffe 1911, 1912, 1916 (Ja am 2.1.2027)
 - Dan Cooper, Sprung mit 200 000 Dollar 1971 (Ja am 2.1.2027)
+- Aloha 243, Flugzeug ohne Dach 1988 (gezeigt am 2.1.2027, Antwort offen)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -21,7 +22,6 @@
 - Mauro Prosperi: verirrt in der Sahara, 1994
 - Anden 1972: Marsch zur Rettung
 - Vesna Vulovic: Sturz aus 10 000 Metern, 1972
-- Aloha 243: Dach weg im Flug, 1988
 - Ada Blackjack: allein auf einer Arktisinsel, 1923
 
 # Musik schon benutzt
@@ -38,3 +38,4 @@
 - Ausbruch-Jazz (fis-Moll, 138 Schlaege, Kontrabass, Besen, gestopfte Trompete, Vibraphon): Alcatraz.
 - Shanty-Stampfer (es-Moll, 118 Schlaege, Akkordeon, Fiedel, Stampfen, Chor): Violet Jessop.
 - Funk-Krimi (gis-Moll, 112 Schlaege, Clavinet, Slap-Bass, Blaeser, Jazzgitarre): Dan Cooper.
+- Insel-Sturm (e-phrygisch, 144 Schlaege, Taiko, Stahltrommel, Panfloete, Tremolo-Streicher): Aloha 243.
