@@ -15,9 +15,11 @@
 - Violet Jessop, drei Schiffe 1911, 1912, 1916 (Ja am 2.1.2027)
 - Dan Cooper, Sprung mit 200 000 Dollar 1971 (Ja am 2.1.2027)
 - Aloha 243, Flugzeug ohne Dach 1988 (Ja am 2.1.2027)
+- Lake Peigneur, See verschwindet im Salzbergwerk 1980 (gezeigt am 2.1.2027, Antwort offen)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
+- Mary Celeste: das Geisterschiff, 1872
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
 - Mauro Prosperi: verirrt in der Sahara, 1994
 - Anden 1972: Marsch zur Rettung
@@ -39,3 +41,4 @@
 - Shanty-Stampfer (es-Moll, 118 Schlaege, Akkordeon, Fiedel, Stampfen, Chor): Violet Jessop.
 - Funk-Krimi (gis-Moll, 112 Schlaege, Clavinet, Slap-Bass, Blaeser, Jazzgitarre): Dan Cooper.
 - Insel-Sturm (e-phrygisch, 144 Schlaege, Taiko, Stahltrommel, Panfloete, Tremolo-Streicher): Aloha 243.
+- Sumpf-Banjo (g-Moll-Blues, 160 Schlaege, Banjo, Mundharmonika, Waschbrett): Lake Peigneur.
