@@ -12,6 +12,7 @@
 - «In this town» Folge 1: Jeder hat einen Akku ueber dem Kopf, erfundene Geschichte (Nein am 2.1.2027, nicht posten)
 - Balto und Togo, Schlittenhunde retten Nome 1925 (Ja am 2.1.2027)
 - Flucht aus Alcatraz 1962 (Ja am 2.1.2027)
+- Violet Jessop, drei Schiffe 1911, 1912, 1916 (gezeigt am 2.1.2027, Antwort offen)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -34,3 +35,4 @@
 - Raetsel-Stadt (d-Moll, 150 Schlaege, Trap-Beat, Spieldose, Zupfstreicher): In this town Folge 1.
 - Schlitten-Galopp (b-Moll, 156 Schlaege, Galopp-Trommeln, Cembalo, Trompete): Balto.
 - Ausbruch-Jazz (fis-Moll, 138 Schlaege, Kontrabass, Besen, gestopfte Trompete, Vibraphon): Alcatraz.
+- Shanty-Stampfer (es-Moll, 118 Schlaege, Akkordeon, Fiedel, Stampfen, Chor): Violet Jessop.
