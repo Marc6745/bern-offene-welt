@@ -9,7 +9,7 @@
 - Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
 - Thailand, Hoehlenrettung 2018 (Ja am 2.1.2027)
 - Joe Simpson, Seil gekappt 1985 (Ja am 2.1.2027)
-- «In this town» Folge 1: Jeder hat einen Akku ueber dem Kopf, erfundene Geschichte (gezeigt 2.1.2027)
+- «In this town» Folge 1: Jeder hat einen Akku ueber dem Kopf, erfundene Geschichte (Nein am 2.1.2027, nicht posten)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
