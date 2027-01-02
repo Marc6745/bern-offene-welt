@@ -7,10 +7,10 @@
 - Gimli Glider, Flugzeug ohne Treibstoff 1983 (Ja am 2.1.2027)
 - Apollo 13, 1970, in 3D (Ja am 2.1.2027)
 - Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
+- Thailand, Hoehlenrettung 2018 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
-- Thailand: Hoehlenrettung 2018
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
 - Mauro Prosperi: verirrt in der Sahara, 1994
 - Joe Simpson: gebrochenes Bein am Berg, 1985
@@ -26,3 +26,4 @@
 - Rock-Jagd (a-Moll, 152 Schlaege, E-Gitarren, Schlagzeug, Blech): Gimli Glider.
 - Weltraum-Orgel (h-Moll, 116 Schlaege, Kirchenorgel, Streicher, Horn): Apollo 13.
 - Drum and Bass (f-Moll, 172 Schlaege, Breakbeats, dunkler Synth-Bass): Hudson-Landung.
+- Marimba-Puls (g-Moll, 126 Schlaege, Marimba, gerader Bass-Schlag, Streicher): Thailand.
