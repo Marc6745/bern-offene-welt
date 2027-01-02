@@ -12,7 +12,7 @@
 - «In this town» Folge 1: Jeder hat einen Akku ueber dem Kopf, erfundene Geschichte (Nein am 2.1.2027, nicht posten)
 - Balto und Togo, Schlittenhunde retten Nome 1925 (Ja am 2.1.2027)
 - Flucht aus Alcatraz 1962 (Ja am 2.1.2027)
-- Violet Jessop, drei Schiffe 1911, 1912, 1916 (gezeigt am 2.1.2027, Antwort offen)
+- Violet Jessop, drei Schiffe 1911, 1912, 1916 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
