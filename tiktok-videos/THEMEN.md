@@ -6,7 +6,7 @@
 - Poon Lim, 133 Tage auf dem Floss 1942 (Ja am 2.1.2027)
 - Gimli Glider, Flugzeug ohne Treibstoff 1983 (Ja am 2.1.2027)
 - Apollo 13, 1970, in 3D (Ja am 2.1.2027)
-- Hudson-Landung 2009, in 3D (gezeigt 2.1.2027)
+- Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
