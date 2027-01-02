@@ -4,7 +4,7 @@
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
 - Chile, 33 Bergleute 2010 (Ja am 2.1.2027)
 - Poon Lim, 133 Tage auf dem Floss 1942 (Ja am 2.1.2027)
-- Gimli Glider, Flugzeug ohne Treibstoff 1983 (gezeigt 2.1.2027)
+- Gimli Glider, Flugzeug ohne Treibstoff 1983 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen

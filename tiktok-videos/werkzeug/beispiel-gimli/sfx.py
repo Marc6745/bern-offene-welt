@@ -2,7 +2,7 @@ def turb(a,b,v,f0=1):
     d=b-a;t=T(d);fx.add(a,nz(d,[70,700])*np.clip(t/.3,0,1)*np.clip((d-t)*3,0,1),v)
 def aus(a):
     t=T(1.6);f=900*np.exp(-t*1.6)+60;fx.add(a,np.sin(2*np.pi*np.cumsum(f)/S)*np.exp(-t*1.3)*np.clip(t*40,0,1),.05);rv.add(a,np.sin(2*np.pi*np.cumsum(f)/S)*np.exp(-t*1.3),.05)
-turb(0,TG['hookdead'],.06);aus(TG['hookdead'])
+turb(0,TG['hookdead'],.06);aus(TG['hookdead']+.3)
 turb(FI['flug']-.2,TG['fluge1'],.06);turb(TG['fluge1'],TG['fluge2'],.035);aus(TG['fluge1']);aus(TG['fluge2'])
 # Alarm
 for k in range(4):

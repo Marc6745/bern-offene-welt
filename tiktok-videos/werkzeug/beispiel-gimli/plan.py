@@ -9,7 +9,7 @@ DRUM={1:([0,2],[],8),2:([0,2.5],[1,3],8),3:([0,.5,2,2.5],[1,3],16)}
 SOLO=30;SOLO2=61;FLAE=48;ZUPF=28;ENDE=(33,45,52)
 MIXX={'solo':(30,.55,.3),'solo2':(61,.55,.45),'zupf':(28,.75,.2),'flae':(48,.45,.5)}
 SEC=[(0.0,R1,'xzupf xbass xdr3 xmot xbraam'),
-(t_('hookdead')-.03,R1,'xorg xflae herz'),
+(t_('hookdead')-.45,R1,'xorg xflae herz'),
 (FI['flug']-.3,R1,'xzupf xbass xdr1'),
 (t_('flugalarm')-.05,R2,'xzupf xbass xdr2 xflae'),
 (t_('fluge2')-.05,R2,'xzupf xbass xdr3 xmot xbraam'),
@@ -27,5 +27,5 @@ SEC=[(0.0,R1,'xzupf xbass xdr3 xmot xbraam'),
 (t_('endealive')-.05,R3,'xzupf xbass xdr3 xmot2 xmot xflae xbraam'),
 (FI['frage']-.25,R1,'xzupf xbass xdr3 xmot'),
 (J['end']+.15,None,'')]
-ANSTIEG=[(t_('hookdead'),1.3,.28),(PH-.03,1.1,.38),(t_('rennenfam')-.05,1.0,.26),(t_('landwheel')-.05,1.5,.36),(t_('endealive')-.05,1.2,.32),(FI['frage']-.25,.8,.25)]
+ANSTIEG=[(t_('hookdead')-.45,1.1,.24),(PH-.03,1.1,.38),(t_('rennenfam')-.05,1.0,.26),(t_('landwheel')-.05,1.5,.36),(t_('endealive')-.05,1.2,.32),(FI['frage']-.25,.8,.25)]
 LEISE=[(t_('landwheel'),LN['land'][0]['e'],.7)]
