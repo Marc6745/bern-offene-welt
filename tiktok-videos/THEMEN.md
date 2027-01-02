@@ -42,3 +42,4 @@
 - Funk-Krimi (gis-Moll, 112 Schlaege, Clavinet, Slap-Bass, Blaeser, Jazzgitarre): Dan Cooper.
 - Insel-Sturm (e-phrygisch, 144 Schlaege, Taiko, Stahltrommel, Panfloete, Tremolo-Streicher): Aloha 243.
 - Sumpf-Banjo (g-Moll-Blues, 160 Schlaege, Banjo, Mundharmonika, Waschbrett): Lake Peigneur.
+- Abgrund (g-Moll, 174 Schlaege, Posaunen, verzerrte Gitarre, Taiko, schweres Banjo): Lake Peigneur, zweite Fassung.

@@ -36,3 +36,5 @@ Nur EIN Video pro Tag, dafuer besonders gut: realistisch und schoen, etwas groes
 - Stimme: so menschlich wie moeglich, maennlich, etwas schnell. Vor dem Bauen zwei oder drei Stimmen mit dem ersten Satz vergleichen (STIMME, TEMPO, auch neuere Stimmen aus den Releases von sherpa-onnx, falls besser), kurze Saetze und natuerliche Pausen schreiben, pruefen ob alles verstaendlich ist. Keine Stimme einer echten Person nachmachen.
 - Musik: wie immer ganz neu und spannend.
 - Reicht die Zeit nicht: lieber weniger 3D-Einstellungen mit langsamen Kamerafahrten als schlechte Bilder. Um 12 Uhr muss etwas Fertiges da sein. Klappt 3D gar nicht, das gezeichnete Video schoen machen und ehrlich sagen warum.
+
+Wunsch von Marc (2.1.2027, 14:51): Videos spannender und etwas gefaehrlicher machen. Vorlage `beispiel-lake`: dunkle Stimmung, Kamerawackeln (beben), rotes Alarmlicht (alarm), flackernde Lampen, kurze Saetze, eine Person in Gefahr, schnelle harte Musik. Immer bei der Wahrheit bleiben.
