@@ -13,6 +13,7 @@
 - Balto und Togo, Schlittenhunde retten Nome 1925 (Ja am 2.1.2027)
 - Flucht aus Alcatraz 1962 (Ja am 2.1.2027)
 - Violet Jessop, drei Schiffe 1911, 1912, 1916 (Ja am 2.1.2027)
+- Dan Cooper, Sprung mit 200 000 Dollar 1971 (gezeigt am 2.1.2027, Antwort offen)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -36,3 +37,4 @@
 - Schlitten-Galopp (b-Moll, 156 Schlaege, Galopp-Trommeln, Cembalo, Trompete): Balto.
 - Ausbruch-Jazz (fis-Moll, 138 Schlaege, Kontrabass, Besen, gestopfte Trompete, Vibraphon): Alcatraz.
 - Shanty-Stampfer (es-Moll, 118 Schlaege, Akkordeon, Fiedel, Stampfen, Chor): Violet Jessop.
+- Funk-Krimi (gis-Moll, 112 Schlaege, Clavinet, Slap-Bass, Blaeser, Jazzgitarre): Dan Cooper.
