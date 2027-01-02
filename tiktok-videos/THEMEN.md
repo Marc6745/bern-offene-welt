@@ -4,10 +4,10 @@
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
 - Chile, 33 Bergleute 2010 (Ja am 2.1.2027)
 - Poon Lim, 133 Tage auf dem Floss 1942 (Ja am 2.1.2027)
+- Gimli Glider, Flugzeug ohne Treibstoff 1983 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
-- Gimli Glider: Flugzeug ohne Treibstoff, 1983
 - Hudson-Landung 2009
 - Thailand: Hoehlenrettung 2018
 - Apollo 13, 1970
@@ -23,3 +23,4 @@
 - Thriller A (Grundmusik von musik.py): Juliane, Okene, British Airways 5390. Nicht mehr unveraendert benutzen.
 - Elektro-Puls (e-Moll, 138 Schlaege, Synth-Arpeggio, Waldhorn): Chile 33 Bergleute.
 - Trommeln und Cello (c-Moll, 100 Schlaege, grosse Trommeln, Cello, Zupfstreicher, Glas): Poon Lim.
+- Rock-Jagd (a-Moll, 152 Schlaege, E-Gitarren, Schlagzeug, Blech): Gimli Glider.

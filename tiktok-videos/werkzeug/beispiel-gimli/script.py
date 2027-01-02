@@ -1,0 +1,15 @@
+L=[
+('hook',"This plane ran out of #fuel fuel, at 41,000|forty-one-thousand feet.",0),
+('hook',"With 69|sixty-nine people on board. Both engines, #dead dead.",.1),
+('flug',"It's 1983|nineteen-eighty-three. A new jet is flying over #can Canada. Suddenly, an #alarm alarm goes off.",0),
+('flug',"One engine #e1 stops. Then, the #e2 other one.",.15),
+('quiet',"And then... #nothing silence.",.6),
+('warum',"Why? Someone mixed up pounds, and #kg kilos. So the plane only had #half half the fuel it needed.",1.0),
+('gleit',"Now, this giant jet is just a #glide glider. But the captain has a #hobby hobby. He flies gliders!",.1),
+('ziel',"The next big airport is too #far far. But the second pilot knows an old #base air base.",.1),
+('rennen',"Just one problem. Today, it's a race #track track. And it's #fam full of families.",.15),
+('land',"The plane comes in, without a #sound sound. The front wheel #wheel breaks. Sparks fly everywhere!",.15),
+('land',"And then... it #stop stops.",.1),
+('ende',"All 69|sixty-nine people. #alive Alive.",.9),
+('frage',"So, be honest. Would #q you stay calm in that plane?",.15),
+]
