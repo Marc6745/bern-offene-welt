@@ -2,7 +2,7 @@
 - Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
-- Chile, 33 Bergleute 2010 (gezeigt 2.1.2027)
+- Chile, 33 Bergleute 2010 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
