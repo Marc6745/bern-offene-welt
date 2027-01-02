@@ -1,10 +1,10 @@
 # Schon gemacht
 - Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
+- British Airways 5390, Pilot aus dem Fenster 1990 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
-- British Airways 5390: Pilot wird aus dem Fenster gesogen, 1990
 - Gimli Glider: Flugzeug ohne Treibstoff, 1983
 - Hudson-Landung 2009
 - Chile: 33 Bergleute unter der Erde, 2010
