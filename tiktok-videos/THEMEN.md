@@ -2,12 +2,12 @@
 - Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
+- Chile, 33 Bergleute 2010 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
 - Gimli Glider: Flugzeug ohne Treibstoff, 1983
 - Hudson-Landung 2009
-- Chile: 33 Bergleute unter der Erde, 2010
 - Thailand: Hoehlenrettung 2018
 - Apollo 13, 1970
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
@@ -21,3 +21,4 @@
 
 # Musik schon benutzt
 - Thriller A (Grundmusik von musik.py): Juliane, Okene, British Airways 5390. Nicht mehr unveraendert benutzen.
+- Elektro-Puls (e-Moll, 138 Schlaege, Synth-Arpeggio, Waldhorn): Chile 33 Bergleute.

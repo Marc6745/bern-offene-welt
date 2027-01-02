@@ -16,3 +16,5 @@ Regeln: nur wahre Geschichten, Fakten vorher im Web pruefen, keine erfundenen Za
 Themen: spannende Ueberlebens- und Rettungsgeschichten, einfach erzaehlt. Jedes Thema nur einmal, siehe `../THEMEN.md`.
 
 Wunsch von Marc (2.1.2027): Jedes Video bekommt NEUE Musik, immer spannend, aber klar anders als beim letzten Video (andere Tonart, anderes Tempo, andere Instrumente und Melodie). Nicht nur den alten Plan kopieren. Jedes Video soll auch sonst etwas Neues haben. Welche Musik schon benutzt wurde, steht in `../THEMEN.md`.
+
+Neue Musik: im `plan.py` BEAT, AKK, ARP, ARPART, BASSR, MOTIV, DRUM, SOLO, SOLO2, FLAE, ZUPF, ENDE selber setzen und die Ebenen xarp xarp1 xbass xorg xmot xmot2 xflae xzupf xdr1-3 xbraam benutzen (Beispiel: `beispiel-mine/plan.py`).

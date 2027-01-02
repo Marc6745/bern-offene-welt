@@ -1,0 +1,16 @@
+L=[
+('hook',"In 2010,|twenty-ten, 33|thirty-three men got #trap buried alive. Deep under a mountain.",0),
+('hook',"For #days 69|sixty-nine days.",.15),
+('mine',"They are #miner miners, in Chile. It's a normal day at work.",0),
+('mine',"Then, the #rock mountain starts to shake. And the only way out, is #col gone.",.15),
+('quiet',"And then... #nothing darkness.",.6),
+('food',"All 33|thirty-three are alive. But they're #deep 2,300|twenty-three hundred feet down. With food, for only #food two days.",1.0),
+('food',"So every man gets two #spoon spoons of tuna. Every two days.",.1),
+('such',"Up above, rescuers keep #drill drilling. Hole after hole. Day after day. But they find #none nothing.",.1),
+('zettel',"Then, on day #sev seventeen, the drill comes back up. And there is a #note note on it.",.15),
+('zettel',"It says: We are okay. All #all thirty-three.",1.0),
+('kapsel',"But how do you get them #how out? They build a tiny steel #cap capsule. Just 21|twenty-one inches #wide wide.",.1),
+('raus',"And on day #sn 69|sixty-nine, they pull them #up up. One, by one, by one.",.15),
+('ende',"Thirty-three men went #down down. Thirty-three men came #back back.",.9),
+('frage',"So, be honest. Could #q you survive 69|sixty-nine days down there?",.15),
+]
