@@ -8,12 +8,12 @@
 - Apollo 13, 1970, in 3D (Ja am 2.1.2027)
 - Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
 - Thailand, Hoehlenrettung 2018 (Ja am 2.1.2027)
+- Joe Simpson, Seil gekappt 1985 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
 - Mauro Prosperi: verirrt in der Sahara, 1994
-- Joe Simpson: gebrochenes Bein am Berg, 1985
 - Anden 1972: Marsch zur Rettung
 - Vesna Vulovic: Sturz aus 10 000 Metern, 1972
 - Aloha 243: Dach weg im Flug, 1988
@@ -27,3 +27,4 @@
 - Weltraum-Orgel (h-Moll, 116 Schlaege, Kirchenorgel, Streicher, Horn): Apollo 13.
 - Drum and Bass (f-Moll, 172 Schlaege, Breakbeats, dunkler Synth-Bass): Hudson-Landung.
 - Marimba-Puls (g-Moll, 126 Schlaege, Marimba, gerader Bass-Schlag, Streicher): Thailand.
+- Gipfel-Jagd (cis-Moll, 148 Schlaege, 3+3+2-Trommeln, Hackbrett, Geige): Joe Simpson.
