@@ -15,7 +15,7 @@
 - Violet Jessop, drei Schiffe 1911, 1912, 1916 (Ja am 2.1.2027)
 - Dan Cooper, Sprung mit 200 000 Dollar 1971 (Ja am 2.1.2027)
 - Aloha 243, Flugzeug ohne Dach 1988 (Ja am 2.1.2027)
-- Lake Peigneur, See verschwindet im Salzbergwerk 1980 (gezeigt am 2.1.2027, Antwort offen)
+- Lake Peigneur, See verschwindet im Salzbergwerk 1980 (Ja am 2.1.2027, zweite Fassung)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
