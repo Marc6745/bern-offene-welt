@@ -7,7 +7,7 @@
 - Gimli Glider, Flugzeug ohne Treibstoff 1983 (Ja am 2.1.2027)
 - Apollo 13, 1970, in 3D (Ja am 2.1.2027)
 - Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
-- Thailand, Hoehlenrettung 2018 (gezeigt 2.1.2027)
+- Thailand, Hoehlenrettung 2018 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
