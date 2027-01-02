@@ -1,0 +1,15 @@
+L=[
+('hook',"This man was lost at #sea sea, for 133|one-hundred-thirty-three days.",0),
+('hook',"All #alone alone. On a tiny wooden #raft raft.",.1),
+('schiff',"It's 1942|nineteen-forty-two. Poon Lim|Limm works on a #ship ship, in the Atlantic.",0),
+('schiff',"Then, two #torp torpedoes hit. The ship sinks in just #two two minutes.",.15),
+('quiet',"And then... #nothing nothing.",.6),
+('floss',"Only water. #every Everywhere. But he finds a wooden raft, just eight #feet feet long.",1.0),
+('leer',"Soon, his food and water are #gone gone. So he catches #rain rain, with his life jacket.",.1),
+('haken',"He takes a #wire wire out of his flashlight. He bends it into a #hook hook. And now, he can #fish fish.",.1),
+('hai',"But he wants something bigger. He pulls a #shark shark onto the raft. It attacks him... and he #win wins.",.15),
+('tage',"Day #d1 fifty. Day #d2 one hundred. Ships pass by. #by Nobody stops.",.15),
+('land',"Then, on day 133|one-hundred-thirty-three, near Brazil, three fishermen #men find him!",.15),
+('ende',"And after all that? He #walk walks off the boat, all by himself.",.9),
+('frage',"So, be honest. Could #q you survive alone on the ocean?",.15),
+]

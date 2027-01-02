@@ -3,6 +3,7 @@
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
 - Chile, 33 Bergleute 2010 (Ja am 2.1.2027)
+- Poon Lim, 133 Tage auf dem Floss 1942 (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -11,7 +12,6 @@
 - Thailand: Hoehlenrettung 2018
 - Apollo 13, 1970
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
-- Poon Lim: 133 Tage allein auf dem Meer, 1942
 - Mauro Prosperi: verirrt in der Sahara, 1994
 - Joe Simpson: gebrochenes Bein am Berg, 1985
 - Anden 1972: Marsch zur Rettung
@@ -22,3 +22,4 @@
 # Musik schon benutzt
 - Thriller A (Grundmusik von musik.py): Juliane, Okene, British Airways 5390. Nicht mehr unveraendert benutzen.
 - Elektro-Puls (e-Moll, 138 Schlaege, Synth-Arpeggio, Waldhorn): Chile 33 Bergleute.
+- Trommeln und Cello (c-Moll, 100 Schlaege, grosse Trommeln, Cello, Zupfstreicher, Glas): Poon Lim.
