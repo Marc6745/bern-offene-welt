@@ -38,3 +38,5 @@ Nur EIN Video pro Tag, dafuer besonders gut: realistisch und schoen, etwas groes
 - Reicht die Zeit nicht: lieber weniger 3D-Einstellungen mit langsamen Kamerafahrten als schlechte Bilder. Um 12 Uhr muss etwas Fertiges da sein. Klappt 3D gar nicht, das gezeichnete Video schoen machen und ehrlich sagen warum.
 
 Wunsch von Marc (2.1.2027, 14:51): Videos spannender und etwas gefaehrlicher machen. Vorlage `beispiel-lake`: dunkle Stimmung, Kamerawackeln (beben), rotes Alarmlicht (alarm), flackernde Lampen, kurze Saetze, eine Person in Gefahr, schnelle harte Musik. Immer bei der Wahrheit bleiben.
+
+TikTok-Grenze (2.1.2027, 15:01): Nach etwa 15 Posts in 24 Stunden lehnt TikTok weitere Posts ueber Windsor.ai ab (code 40000, «too many posts via OpenAPI in the last 24 hours»). Dann nicht wiederholt versuchen, sondern Marc das Video zum Selber-Hochladen geben oder spaeter posten, wenn er das will.
