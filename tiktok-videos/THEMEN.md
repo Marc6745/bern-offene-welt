@@ -1,6 +1,6 @@
 # Schon gemacht
 - Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
-- Harrison Okene, gesunkenes Schiff 2013 (gezeigt 2.1.2027)
+- Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
