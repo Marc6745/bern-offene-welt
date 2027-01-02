@@ -24,7 +24,15 @@ Ablauf: `pip install bpy opencv-python-headless` (Blender, rechnet ohne Grafikka
 
 Beste Grafik bisher: `beispiel-hudson-3d` (Flugzeug, Stadt, Fluss, Bruecke, Boote, Menschen; `hudson.py film NAME`, neues `flow.py` ohne Geisterkanten, Farbkorrektur, Gischt und Rauch in `film3d.js`). Rechenzeit etwa 45 Minuten. Marc wuenscht seit 2.1.2027 11:55 diese bessere Grafik.
 
-WICHTIG (Marc, 2.1.2027, 12:52): Wieder die normalen, einfach gezeichneten Videos machen, KEIN 3D, ausser er verlangt es. Das gilt auch fuer das taegliche Video.
+WICHTIG (Marc, 2.1.2027, 12:52): Wieder die normalen, einfach gezeichneten Videos machen, KEIN 3D, ausser er verlangt es. Gilt fuer die Zusatzvideos vom 2.1.2027, NICHT mehr fuer das taegliche Video (siehe naechster Abschnitt).
 
 ## Kloetzchen-Stadt «In this town, everybody ...» (Wunsch von Marc, 2.1.2027, 13:18)
 Vorlage `beispiel-town`: eigene 3D-Maschine mit eigenen Kloetzchen-Figuren (figur, haus, baum, strasse, akku), schnell gerechnet. Stimme STIMME=14 TEMPO=1.1 (junger Erzaehler, Ich-Form). Aufbau: verrueckte Regel, Ich bin anders, Geheimnis, Wendung, offene Frage. Immer eigene Geschichten und eigene Figuren, keine Roblox-Figuren oder -Logos und keine Folgen anderer Kanaele nachmachen.
+
+## Das taegliche Video ab 3.1.2027 (Wunsch von Marc, 2.1.2027, 14:40)
+Nur EIN Video pro Tag, dafuer besonders gut: realistisch und schoen, etwas groessere Geschichte, bessere Stimme. Frueh vorbereiten, um 12:00 Uhr (Zuerich) im Chat schicken.
+- Bild: echtes 3D wie `beispiel-hudson-3d` (beste Grafik bisher), jeden Tag nach Moeglichkeit etwas besser: Licht, Material, Nebel, Wasser, Kamerafahrten. `setup.sh` und `pip install bpy opencv-python-headless` zuerst starten, die alten Pfade /home/claude/v3d anpassen. Rechenzeit rund 45 Minuten einplanen, Testbilder vorher klein rechnen und anschauen. Themen mit Maschinen, Meer, Bergen, Flugzeugen, Weltall waehlen (Menschen in 3D sind schwierig, eher klein oder von hinten).
+- Geschichte: 75 bis 90 Sekunden statt 50. Mehr Aufbau: starker Einstieg, wer und wo, Problem, es wird schlimmer, Stille, Wendung, Ausgang, eine ueberraschende wahre Tatsache, Frage.
+- Stimme: so menschlich wie moeglich, maennlich, etwas schnell. Vor dem Bauen zwei oder drei Stimmen mit dem ersten Satz vergleichen (STIMME, TEMPO, auch neuere Stimmen aus den Releases von sherpa-onnx, falls besser), kurze Saetze und natuerliche Pausen schreiben, pruefen ob alles verstaendlich ist. Keine Stimme einer echten Person nachmachen.
+- Musik: wie immer ganz neu und spannend.
+- Reicht die Zeit nicht: lieber weniger 3D-Einstellungen mit langsamen Kamerafahrten als schlechte Bilder. Um 12 Uhr muss etwas Fertiges da sein. Klappt 3D gar nicht, das gezeichnete Video schoen machen und ehrlich sagen warum.
