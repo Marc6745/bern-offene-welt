@@ -25,3 +25,6 @@ Ablauf: `pip install bpy opencv-python-headless` (Blender, rechnet ohne Grafikka
 Beste Grafik bisher: `beispiel-hudson-3d` (Flugzeug, Stadt, Fluss, Bruecke, Boote, Menschen; `hudson.py film NAME`, neues `flow.py` ohne Geisterkanten, Farbkorrektur, Gischt und Rauch in `film3d.js`). Rechenzeit etwa 45 Minuten. Marc wuenscht seit 2.1.2027 11:55 diese bessere Grafik.
 
 WICHTIG (Marc, 2.1.2027, 12:52): Wieder die normalen, einfach gezeichneten Videos machen, KEIN 3D, ausser er verlangt es. Das gilt auch fuer das taegliche Video.
+
+## Kloetzchen-Stadt «In this town, everybody ...» (Wunsch von Marc, 2.1.2027, 13:18)
+Vorlage `beispiel-town`: eigene 3D-Maschine mit eigenen Kloetzchen-Figuren (figur, haus, baum, strasse, akku), schnell gerechnet. Stimme STIMME=14 TEMPO=1.1 (junger Erzaehler, Ich-Form). Aufbau: verrueckte Regel, Ich bin anders, Geheimnis, Wendung, offene Frage. Immer eigene Geschichten und eigene Figuren, keine Roblox-Figuren oder -Logos und keine Folgen anderer Kanaele nachmachen.

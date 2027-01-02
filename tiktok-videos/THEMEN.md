@@ -9,6 +9,7 @@
 - Hudson-Landung 2009, in 3D (Ja am 2.1.2027)
 - Thailand, Hoehlenrettung 2018 (Ja am 2.1.2027)
 - Joe Simpson, Seil gekappt 1985 (Ja am 2.1.2027)
+- «In this town» Folge 1: Jeder hat einen Akku ueber dem Kopf, erfundene Geschichte (gezeigt 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -28,3 +29,4 @@
 - Drum and Bass (f-Moll, 172 Schlaege, Breakbeats, dunkler Synth-Bass): Hudson-Landung.
 - Marimba-Puls (g-Moll, 126 Schlaege, Marimba, gerader Bass-Schlag, Streicher): Thailand.
 - Gipfel-Jagd (cis-Moll, 148 Schlaege, 3+3+2-Trommeln, Hackbrett, Geige): Joe Simpson.
+- Raetsel-Stadt (d-Moll, 150 Schlaege, Trap-Beat, Spieldose, Zupfstreicher): In this town Folge 1.
