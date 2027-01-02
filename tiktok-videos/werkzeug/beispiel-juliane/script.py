@@ -1,0 +1,18 @@
+L=[
+('hook',"In 1971,|nineteen-seventy-one, a #girl 17-year-old|seventeen-year-old girl fell out of a #fell plane.",0),
+('hook',"From #km 10,000|ten-thousand feet. And she #lived lived.",.1),
+('plane',"It's Christmas Eve. #juliane Juliane|Julianna Koepcke|Kepka is flying over the jungle in Peru.",0),
+('plane',"She's in seat #seat 19F,|nineteen-F, by the window. Her #mom mom is right next to her.",.1),
+('storm',"Then, they fly into a #storm thunderstorm.",.1),
+('storm',"#bolt Lightning hits the plane. And it #break breaks apart, in mid-air.",.15),
+('fall',"Suddenly, she's #out outside. Still strapped to her #strap seat. Falling, straight into the #down jungle.",.1),
+('quiet',"And then... #nothing silence.",.6),
+('wake',"The next #morning morning, she #eyes opens her eyes.",1.3),
+('wake',"A broken #bone collarbone. Only one #shoe shoe. And she's completely #alone alone.",.1),
+('rule',"But her #dad dad once taught her a rule. If you're lost, find #water water, and follow it. It leads to #people people.",.1),
+('walk',"So she #walk walks. Day after day. And all she has to eat, is a bag of #candy candy.",.1),
+('hut',"On day #ten ten, she finds a #boat boat. And a small #hut hut.",.1),
+('hut',"The next day, some #men men come back... and they #found find her.",.15),
+('end',"There were #ninety 92|ninety-two people on that plane. She was the #only only one who made it out alive.",1.1),
+('frage',"So, be honest. What would #q you have done first?",.2),
+]

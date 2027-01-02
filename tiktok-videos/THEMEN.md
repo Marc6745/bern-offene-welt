@@ -1,0 +1,20 @@
+# Schon gemacht
+- Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
+- Harrison Okene, gesunkenes Schiff 2013 (gezeigt 2.1.2027)
+- Petrow 1983 (nicht posten, Thema nicht gewuenscht)
+
+# Ideen
+- British Airways 5390: Pilot wird aus dem Fenster gesogen, 1990
+- Gimli Glider: Flugzeug ohne Treibstoff, 1983
+- Hudson-Landung 2009
+- Chile: 33 Bergleute unter der Erde, 2010
+- Thailand: Hoehlenrettung 2018
+- Apollo 13, 1970
+- Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
+- Poon Lim: 133 Tage allein auf dem Meer, 1942
+- Mauro Prosperi: verirrt in der Sahara, 1994
+- Joe Simpson: gebrochenes Bein am Berg, 1985
+- Anden 1972: Marsch zur Rettung
+- Vesna Vulovic: Sturz aus 10 000 Metern, 1972
+- Aloha 243: Dach weg im Flug, 1988
+- Ada Blackjack: allein auf einer Arktisinsel, 1923

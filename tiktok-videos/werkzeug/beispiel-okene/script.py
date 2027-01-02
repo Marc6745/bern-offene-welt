@@ -1,0 +1,17 @@
+L=[
+('hook',"In 2013,|twenty-thirteen, a ship #sank sank to the bottom of the ocean.",0),
+('hook',"Three days later, a diver #hand found a hand. And the hand #grab grabbed him.",.1),
+('koch',"Harrison #okene Okene|O'Kenny is the cook, on a #tug tugboat near Nigeria.",0),
+('koch',"It's almost five in the morning. He's in the #wc bathroom.",.1),
+('welle',"Then, a huge #wave wave hits. The ship #flip flips over. And it sinks. One hundred feet #down down.",.15),
+('quiet',"And then... #nothing darkness.",.6),
+('luft',"But Harrison finds a tiny #air air pocket. Just four #feet feet high.",1.2),
+('luft',"All he has, is one bottle of #coke Coke.",.1),
+('zeit',"Ten #h1 hours go by. Twenty #h2 hours. Forty #h3 hours. And the air is running #low out.",.1),
+('taucher',"Then, after #sixty sixty hours, he sees a #light light.",.15),
+('taucher',"Divers! But they're only looking for #bodies bodies.",.1),
+('hand',"So he reaches out... and #touch grabs the diver's hand. He's #alive alive!",.15),
+('ende',"There were #twelve twelve people on that ship. He was the #only only one who survived.",1.0),
+('ende',"And later? He became a #job diver himself.",.15),
+('frage',"So, be honest. Would #q you ever go back into the water?",.1),
+]

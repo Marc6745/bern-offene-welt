@@ -1,0 +1,32 @@
+SH.sort((a,b)=>a.t-b.t);SH.forEach((s,i)=>s.end=SH[i+1]?.t??1e9);
+// ---------- Kulisse, Buehne, Jahr
+const yearOf=(s,t)=>typeof s.yr==='function'?(()=>{const ls=LN.tril.slice(1),y=['2018','2020','2022','2025','2026'];let k=0;ls.forEach((l,i)=>{if(t>=l.t-.1)k=i});return[y[k],ls[k].t-.1,k?y[k-1]:'']})():[s.yr,-9,''];
+const stage=createCanvas(W,H),sg=stage.getContext('2d'),ref=createCanvas(W,420),rg=ref.getContext('2d');
+const GY=1255,HZ=1120;
+function shot(g,s,t){g.save();g.globalAlpha=1;const b=s.bg,u=Math.max(0,t-s.t);
+ g.fillStyle=lg(g,0,0,0,HZ,...b.w);g.fillRect(0,0,W,HZ+2);glow(g,540,820,760,b.k,.32);
+ const[y,yt,pv]=yearOf(s,t);if(y){const dx=Math.sin(u*.25)*10-5;const dr=(q,o,a)=>{g.globalAlpha=a;g.font='430px Ant';g.textAlign='center';g.textBaseline='alphabetic';g.fillStyle=b.yc;g.fillText(q,540+dx,505+o)};const e=pv?oC(P(t,yt,.4)):1;if(e<1)dr(pv,-e*160,1-e);dr(y,(1-e)*160,e);g.globalAlpha=1}
+ g.fillStyle=lg(g,0,HZ,0,H,...b.f);g.fillRect(0,HZ,W,H-HZ);g.fillStyle=lg(g,0,HZ-60,0,HZ+60,ra(b.f[0].length===7?b.w[1]:'#000000',1),ra(b.f[0],0));g.fillRect(0,HZ-2,W,62);glow(g,540,GY+30,620,b.k,.3,120);
+ // Kamera: langsamer Zoom + Kick bei jedem Klick
+ let z=1+.045*(1-Math.exp(-u*.35));for(const c of CK){const e=t-c;if(e>=0&&e<.5)z+=.017*Math.exp(-e*9)}const px=Math.sin(u*.5+s.t)*7;
+ sg.setTransform(1,0,0,1,0,0);sg.clearRect(0,0,W,H);sg.globalAlpha=1;sg.translate(540+px,GY);sg.scale(z,z);s.ob(sg,t);sg.setTransform(1,0,0,1,0,0);sg.globalAlpha=1;
+ rg.setTransform(1,0,0,1,0,0);rg.globalCompositeOperation='source-over';rg.clearRect(0,0,W,420);rg.save();rg.translate(0,GY+10);rg.scale(1,-1);rg.drawImage(stage,0,0,W,GY+6,0,0,W,GY+6);rg.restore();rg.globalCompositeOperation='destination-in';rg.fillStyle=lg(rg,0,0,0,330,'rgba(0,0,0,.26)','rgba(0,0,0,0)');rg.fillRect(0,0,W,420);
+ g.drawImage(ref,0,GY+4);g.drawImage(stage,0,0);
+ // Staub im Licht
+ const r=rng(77);for(let i=0;i<26;i++){const x=(r()*W+t*(8+r()*16))%W,yy=(r()*1300-t*(6+r()*12)+1e5)%1300;g.globalAlpha=.1+.22*Math.abs(Math.sin(t*.8+i));ell(g,x,yy,1.5+r()*3,1.5+r()*3,b.k)}g.globalAlpha=1;
+ g.save();g.translate(540+px,GY);g.scale(z,z);s.ov&&s.ov(g,t);g.restore();g.restore()}
+// ---------- Untertitel: aktives Wort in blauer Kapsel
+const CAP=[];for(const l of J.lines){let c=[];const fl=()=>{if(c.length)CAP.push(c);c=[]};for(const w of l.words){const n=c.reduce((a,b)=>a+b.w.length+1,0)+w.w.length;if(c.length&&(n>19||c.length>=4))fl();c.push(w);if(/[.,:!?]$/.test(w.w))fl()}fl()}
+function caps(g,t){let k=-1;for(let i=0;i<CAP.length;i++)if(t>=CAP[i][0].t-.05)k=i;if(k<0)return;const c=CAP[k],end=Math.min(c.at(-1).e+.3,CAP[k+1]?.[0].t??1e9);if(t>end)return;const z=80,u=P(t,c[0].t-.05,.12);g.font=z+'px IB';const ws=c.map(w=>w.w.replace(/[.,:]+$/,'')),wd=ws.map(w=>g.measureText(w).width),sp=30,tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1),s=Math.min(1,900/tot);at(g,540,1545,0,s*L(.82,1,bk(u)),undefined,()=>{let x=-tot/2;let ai=0;c.forEach((w,i)=>{if(t>=w.t-.03)ai=i});ws.forEach((w,i)=>{if(i===ai){g.save();g.shadowColor='rgba(0,0,0,.4)';g.shadowBlur=20;g.shadowOffsetY=6;rr(g,x-17,-47,wd[i]+34,100,26,'#0A6CFF');g.restore()}x+=wd[i]+sp});x=-tot/2;ws.forEach((w,i)=>{g.font=z+'px IB';g.textAlign='left';g.textBaseline='alphabetic';if(i!==ai){g.save();g.lineJoin='round';g.strokeStyle='rgba(8,9,14,.92)';g.lineWidth=17;g.strokeText(w,x,30);g.restore()}g.fillStyle='#fff';g.fillText(w,x,30);x+=wd[i]+sp})})}
+// ---------- Rahmen
+const A1=createCanvas(W,H),ag=A1.getContext('2d'),B1=createCanvas(W,H),bg=B1.getContext('2d');
+const grain=(()=>{const r=rng(1);return[0,1,2,3].map(()=>{const c=createCanvas(270,480),q=c.getContext('2d'),d=q.createImageData(270,480);for(let i=0;i<d.data.length;i+=4){const v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=10}q.putImageData(d,0,0);return c})})();
+function frame(g,t){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;let i=SH.length-1;while(i>0&&t<SH[i].t)i--;const s=SH[i],p=SH[i-1],dur=s.tr==='fade'?.9:.42,u=i?P(t,s.t,dur):1;
+ if(u<1&&s.tr!=='cut'&&s.tr!=='flash'){ag.globalAlpha=1;bg.globalAlpha=1;shot(ag,p,t);shot(bg,s,t);const pos=x=>io(cl(x));if(s.tr==='fade'){g.drawImage(A1,0,0);g.globalAlpha=u;g.drawImage(B1,0,0);g.globalAlpha=1}else{const M=6;for(let m=0;m<M;m++){const e=pos(u+m/M*.55/FPS/dur);g.globalAlpha=1/(m+1);if(s.tr==='left'){g.drawImage(A1,-e*W,0);g.drawImage(B1,(1-e)*W,0)}else if(s.tr==='up'){g.drawImage(A1,0,-e*H);g.drawImage(B1,0,(1-e)*H)}else{const z=1+e*1.6,z2=.6+.4*e;const q=(im,k,a)=>{g.globalAlpha=a/(m+1);g.drawImage(im,540-540*k,900-900*k,W*k,H*k)};if(e<.5)q(A1,z,1);else{g.globalAlpha=1/(m+1);g.drawImage(B1,540-540*(1+(1-e)*.9),900-900*(1+(1-e)*.9),W*(1+(1-e)*.9),H*(1+(1-e)*.9))}}}g.globalAlpha=1}}
+ else shot(g,s,t);
+ if(s.tr==='flash'||(s.tr==='zoom'&&u<1)){const e=t-s.t,k=s.tr==='flash'?cl(1-e/.45)*.95:.5*Math.sin(Math.PI*u);if(k>0){g.globalAlpha=k;g.fillStyle='#fff';g.fillRect(0,0,W,H);g.globalAlpha=1}}
+ const vg=g.createRadialGradient(540,900,720,540,960,1260);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.45)');g.fillStyle=vg;g.fillRect(0,0,W,H);g.drawImage(grain[Math.floor(t*15)%4],0,0,W,H);
+ caps(g,t);g.fillStyle='rgba(255,255,255,.2)';g.fillRect(0,0,W,9);g.fillStyle='#0A6CFF';g.fillRect(0,0,W*t/DUR,9);const o=P(t,DUR-.5,.5);if(o>0){g.globalAlpha=o;g.fillStyle='#000';g.fillRect(0,0,W,H);g.globalAlpha=1}}
+const cv=createCanvas(W,H),g=cv.getContext('2d'),[,,mode,...R]=process.argv;
+if(mode==='stills'){const ts=R.slice(1).map(Number),n=ts.length,c=Math.min(8,n),sh=createCanvas(c*360,Math.ceil(n/c)*640),q=sh.getContext('2d');ts.forEach((t,i)=>{frame(g,t);q.drawImage(cv,(i%c)*360,Math.floor(i/c)*640,360,640)});fs.writeFileSync(R[0],sh.toBuffer('image/png'))}
+else if(mode==='teil')(async()=>{const[a,b]=R.map(Number),e=Math.min(b,N),out=`${NM}_${String(a).padStart(5,'0')}.mp4`;const ff=spawn('ffmpeg',['-y','-v','error','-f','rawvideo','-pix_fmt','rgba','-s',W+'x'+H,'-r','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','tmp_'+out],{stdio:['pipe','inherit','inherit']});for(let i=a;i<e;i++){frame(g,i/FPS);const d=Buffer.from(g.getImageData(0,0,W,H).data.buffer);if(!ff.stdin.write(d))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();ff.on('close',c=>{if(!c)fs.renameSync('tmp_'+out,out);console.log(out,c,e-a)})})();
