@@ -16,10 +16,10 @@
 - Dan Cooper, Sprung mit 200 000 Dollar 1971 (Ja am 2.1.2027)
 - Aloha 243, Flugzeug ohne Dach 1988 (Ja am 2.1.2027)
 - Lake Peigneur, See verschwindet im Salzbergwerk 1980 (Ja am 2.1.2027, zweite Fassung; NOCH NICHT gepostet, TikTok-Tageslimit erreicht)
+- Mary Celeste, Geisterschiff 1872 (gezeigt am 2.1.2027, Antwort offen)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
-- Mary Celeste: das Geisterschiff, 1872
 - Steven Callahan: 76 Tage auf dem Rettungsfloss, 1982
 - Mauro Prosperi: verirrt in der Sahara, 1994
 - Anden 1972: Marsch zur Rettung
@@ -43,3 +43,4 @@
 - Insel-Sturm (e-phrygisch, 144 Schlaege, Taiko, Stahltrommel, Panfloete, Tremolo-Streicher): Aloha 243.
 - Sumpf-Banjo (g-Moll-Blues, 160 Schlaege, Banjo, Mundharmonika, Waschbrett): Lake Peigneur.
 - Abgrund (g-Moll, 174 Schlaege, Posaunen, verzerrte Gitarre, Taiko, schweres Banjo): Lake Peigneur, zweite Fassung.
+- Geisterschiff (h-Moll, 132 Schlaege, Roehrenglocken, Celesta, Chor, pumpender Bass): Mary Celeste.
