@@ -1,5 +1,5 @@
 L=[
-('hook',"His leg is #leg broken. His friend cuts the #cut rope. And he falls, deep into the #ice ice.",.1),
+('hook',"His leg is #leg broken. His friend cuts the #cut rope. And he falls, into a deep hole of #ice ice.",.1),
 ('berg',"It's 1985|nineteen-eighty-five. Joe and Simon climb a #peak giant mountain in Peru. They make it to the #top top.",.1),
 ('unfall',"But on the way down, Joe falls. And his leg #snap snaps.",.15),
 ('seil',"So Simon ties a rope to him, and lowers him down. Step by #step step. In a #storm snowstorm.",.1),
