@@ -3,7 +3,7 @@
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
 - British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
 - Chile, 33 Bergleute 2010 (Ja am 2.1.2027)
-- Poon Lim, 133 Tage auf dem Floss 1942 (gezeigt 2.1.2027)
+- Poon Lim, 133 Tage auf dem Floss 1942 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
