@@ -1,7 +1,7 @@
 # Schon gemacht
 - Juliane Koepcke, Flugzeug im Dschungel 1971 (gepostet 2.1.2027)
 - Harrison Okene, gesunkenes Schiff 2013 (Ja am 2.1.2027)
-- British Airways 5390, Pilot aus dem Fenster 1990 (gezeigt 2.1.2027)
+- British Airways 5390, Pilot aus dem Fenster 1990 (Ja am 2.1.2027)
 - Petrow 1983 (nicht posten, Thema nicht gewuenscht)
 
 # Ideen
@@ -18,3 +18,6 @@
 - Vesna Vulovic: Sturz aus 10 000 Metern, 1972
 - Aloha 243: Dach weg im Flug, 1988
 - Ada Blackjack: allein auf einer Arktisinsel, 1923
+
+# Musik schon benutzt
+- Thriller A (Grundmusik von musik.py): Juliane, Okene, British Airways 5390. Nicht mehr unveraendert benutzen.

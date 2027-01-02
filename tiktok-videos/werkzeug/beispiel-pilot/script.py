@@ -1,0 +1,17 @@
+L=[
+('hook',"In 1990,|nineteen-ninety, a pilot got #out sucked out of his own plane.",0),
+('hook',"At #ft 17,000|seventeen-thousand feet. And he #lived lived.",.1),
+('plane',"It's a normal #morning morning flight, from #route England to Spain. Captain #tim Tim Lancaster is flying.",0),
+('plane',"Nigel, a flight attendant, asks the pilots if they want some #tea tea.",.1),
+('knall',"Then, all of a sudden, there is a huge #bang bang.",.15),
+('knall',"The #window window is gone. And so is the #cap captain.",.05),
+('quiet',"And then... #nothing nothing.",.6),
+('halb',"He's hanging #outside outside, halfway through the window. Only his #legs legs are still in.",1.0),
+('halten',"Nigel #grab grabs him, and holds on. The wind is #cold freezing. When he can't hold on anymore, the #team others take over.",.1),
+('tot',"Everyone thinks the captain is #dead dead. But they #never never let go.",.15),
+('land',"After about twenty #min minutes, the co-pilot|co pilot #land lands the plane.",.15),
+('lebt',"And the captain? He's #alive alive! Just frostbite, and a few broken #bones bones.",.15),
+('grund',"The reason? 84|eighty-four of the 90|ninety window #bolts bolts, were too #small small.",.8),
+('ende',"And later? He went #back back to work, as a pilot.",.15),
+('frage',"So, be honest. Would #q you ever fly again?",.1),
+]

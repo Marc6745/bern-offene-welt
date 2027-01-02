@@ -14,3 +14,5 @@
 Stil: Maennerstimme (Nummer 16, Tempo 1.12), Thriller-Musik, bei jedem neuen Ding ein Klick, starker Einstieg in den ersten 3 Sekunden, am Schluss eine Frage mit zwei Knoepfen.
 Regeln: nur wahre Geschichten, Fakten vorher im Web pruefen, keine erfundenen Zahlen oder Zitate. Echte Menschen nur von hinten oder ohne Gesicht. Keine Logos, kein Blut, kein Suizid, nichts Politisches, nichts zu Russland.
 Themen: spannende Ueberlebens- und Rettungsgeschichten, einfach erzaehlt. Jedes Thema nur einmal, siehe `../THEMEN.md`.
+
+Wunsch von Marc (2.1.2027): Jedes Video bekommt NEUE Musik, immer spannend, aber klar anders als beim letzten Video (andere Tonart, anderes Tempo, andere Instrumente und Melodie). Nicht nur den alten Plan kopieren. Jedes Video soll auch sonst etwas Neues haben. Welche Musik schon benutzt wurde, steht in `../THEMEN.md`.
